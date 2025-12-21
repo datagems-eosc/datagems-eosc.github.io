@@ -5,6 +5,22 @@ repo_url: https://github.com/datagems-eosc/
 
 nav:
   - Overview: index.md
+  - Gateway Api: 'https://datagems-eosc.github.io/dg-app-api/'
+  - UI: 'https://datagems-eosc.github.io/dg-app-ui/'
+  - AAI Service: 'https://datagems-eosc.github.io/dg-aai/'
+  - Data Workflow Orchestrator: 'https://datagems-eosc.github.io/dg-data-workflow/'
+  - Data Model Management: 'https://datagems-eosc.github.io/data-model-management/'
+  - MoMa Management Service: 'TODO'
+  - Analytical Pattern Management Service: 'https://datagems-eosc.github.io/ap-management/'
+  - In-Dataset Discovery Service: 'https://datagems-eosc.github.io/in-dataset-discovery-docs/'
+  - Cross-Dataset Discovery Service: 'https://datagems-eosc.github.io/cross-dataset-discovery-docs/'
+  - Dataset Profiling Service: 'https://datagems-eosc.github.io/dg-dataset-profiler/'
+  - Dataset Linking Service: 'TODO'
+  - Dataset Recommendation Service: 'https://datagems-eosc.github.io/dataset-recsys/'
+  - Query Recommendation Service: 'https://datagems-eosc.github.io/query-recommender/'
+  - Dataset Packaging Service: 'https://datagems-eosc.github.io/dataset-packaging-docs/'
+  - Accounting Service: 'https://datagems-eosc.github.io/dg-accounting/'
+  - Logging Service: 'https://datagems-eosc.github.io/dg-logging/'
   - License: license.md
 
 
